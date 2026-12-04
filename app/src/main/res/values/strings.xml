@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Subway Thief</string>
-    <string name="first_screen">Subway runner game with obstacle avoidance and coin collection</string>
+    <string name="start_button">Start Game</string>
+    <string name="hello_world">Hello world!</string>
 </resources>
